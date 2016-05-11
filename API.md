@@ -77,9 +77,6 @@ This is a work in progress of the new API structure for 0.9.0
 | post | /api/courses | Create a course |
 | get | /api/courses/{course_id} | Get a course |
 | post | /api/courses/{course_id} | Update a course |
-| post | /api/password | Update current user's password |
-| get | /api/users/{user_id}/courses | List all courses for user |
-| get | /api/users/{user_id}/edit | Check if current user has edit permissions for user |
 
 ***
 
