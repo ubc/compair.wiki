@@ -232,11 +232,70 @@ Additional unrestricted access fields:
 ##### API Calls
 | Method | HTTP request | Description |
 | --- | --- | --- |
-| get | /api/courses/{course_id}/assignment/{assignment_id}/answers/{answer_id}/comments | Paginated list all comments for an answer. Can be filtered by user_id, group, list of answer ids |
-| get | /api/courses/{course_id}/assignment/{assignment_id}/answer_comments | Paginated list all answer comments for an assignment. Can be filtered by list of user ids, only self evals, no self evals, list of comment ids |
-| post | /api/courses/{course_id}/assignment/{assignment_id}/answers/{answer_id}/comments | Create a comment for answer |
-| get | /api/courses/{course_id}/assignment/{assignment_id}/answers/{answer_id}/comments/{comment_id} | Get comment |
-| post | /api/courses/{course_id}/assignment/{assignment_id}/answers/{answer_id}/comments/{comment_id} | Update comment |
-| delete | /api/courses/{course_id}/assignment/{assignment_id}/answers/{answer_id}/comments/{comment_id} | Remove comment |
+| get | /api/courses/{course_id}/assignment/{assignment_id}/ answers/{answer_id}/comments | Paginated list all comments for an answer. Can be filtered by user_id, group, list of answer ids |
+| get | /api/courses/{course_id}/assignment/{assignment_id}/ answer_comments | Paginated list all answer comments for an assignment. Can be filtered by list of user ids, only self evals, no self evals, list of comment ids |
+| post | /api/courses/{course_id}/assignment/{assignment_id}/ answers/{answer_id}/comments | Create a comment for answer |
+| get | /api/courses/{course_id}/assignment/{assignment_id}/ answers/{answer_id}/comments/{comment_id} | Get comment |
+| post | /api/courses/{course_id}/assignment/{assignment_id}/ answers/{answer_id}/comments/{comment_id} | Update comment |
+| delete | /api/courses/{course_id}/assignment/{assignment_id}/ answers/{answer_id}/comments/{comment_id} | Remove comment |
 
 ***
+
+
+#### Comparisons
+
+##### Comparison Resource 
+```
+{
+    id: Integer,
+    course_id: Integer,
+    assignment_id: Integer,
+    criteria_id: Integer,
+    user_id: Integer,
+    answer1_id: Integer,
+    answer2_id: Integer,
+    winner_id: Integer,
+    content: String,
+    answer1: Answer Resource,
+    answer2: Answer Resource,
+    criterion: Criteria Resource,
+    user_displayname: String,
+    user_avatar: String,
+    created: DateTime
+}
+```
+Additional unrestricted access fields:
+```
+{
+    user_fullname: String
+}
+```
+
+##### API Calls
+| Method | HTTP request | Description |
+| --- | --- | --- |
+| get | /api/courses/{course_id}/comparisons/count | List of comparison counts for current user for all assignments in course |
+| get | /api/courses/{course_id}/comparisons/comparison_available | Boolean list if new comparison pairs are available for current user for all assignments in course |
+| get | /api/courses/{course_id}/assignment/{assignment_id}/comparisons | Get the next or current comparison set for current user for the assignment |
+| post | /api/courses/{course_id}/assignment/{assignment_id}/comparisons | Updates current comparison set for current user for the assignment |
+| get | /api/courses/{course_id}/assignment/{assignment_id}/comparisons/users /{user_id}/count | Get the number of comparison sets the user has completed for the assignment |
+| get | /api/courses/{course_id}/assignment/{assignment_id}/comparisons/users /{user_id}/comparison_available | Get if the user has a comparison set available for them |
+
+***
+
+
+#### Class List
+
+
+##### API Calls
+| Method | HTTP request | Description |
+| --- | --- | --- |
+| get | /api/courses/{course_id}/users | Paginated list all users in a course |
+| post | /api/courses/{course_id}/users | Add a user to a course |
+| post | /api/courses/{course_id}/users/{user_id} | Update course role for a user in a course |
+| delete | /api/courses/{course_id}/users/{user_id} | Remove a user from a course |
+| get | /api/courses/{course_id}/users/instructors/labels | list of TAs and Instructors labels |
+| get | /api/courses/{course_id}/users/students | list of Students in the course |
+
+***
+
