@@ -299,3 +299,68 @@ Additional unrestricted access fields:
 
 ***
 
+#### Course Groups
+
+##### API Calls
+| Method | HTTP request | Description |
+| --- | --- | --- |
+| get | /api/courses/{course_id}/groups | List of all group names in a course |
+| post | /api/courses/{course_id}/groups | Import CSV file containing all group listing for course  |
+| get | /api/courses/{course_id}/groups/{group_name} | List of members of a group in a course |
+| post | /api/courses/{course_id}/users/{user_id}/groups/{group_name}  | Add a user to a group in a course |
+| delete | /api/courses/{course_id}/users/{user_id}/groups | Remove a user from any group in a course |
+
+***
+
+
+#### Attachments
+
+##### API Calls
+| Method | HTTP request | Description |
+| --- | --- | --- |
+| post | /api/attachment | Upload a new file attachment  |
+| get | /api/attachment/{file_id} | Get a file attachment |
+| delete | /api/attachment/{file_id} | Remove a file attachment |
+
+***
+
+
+#### Timer
+
+##### API Calls
+| Method | HTTP request | Description |
+| --- | --- | --- |
+| get | /api/timer | Get the system's current time |
+
+***
+
+#### Course Report
+
+##### API Calls
+| Method | HTTP request | Description |
+| --- | --- | --- |
+| get | /api/courses/{course_id}/report | Get report on all or selected assignments for a course |
+
+***
+
+
+#### Course Report
+
+##### API Calls
+| Method | HTTP request | Description |
+| --- | --- | --- |
+| get | /api/courses/{course_id}/report | Exports CSV file report on all or selected assignments for a course |
+
+***
+
+
+
+#### Assignment Gradebook
+
+##### API Calls
+| Method | HTTP request | Description |
+| --- | --- | --- |
+| get | /api/courses/{course_id}/assignment/{assignment_id}/gradebook | Get grades for all students for an assignemnt |
+
+***
+
