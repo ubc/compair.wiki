@@ -364,3 +364,31 @@ Additional unrestricted access fields:
 
 ***
 
+
+
+#### Criteria
+
+##### Criteria Resource 
+```
+{
+    id: Integer,
+    user_id: Integer,
+    name: String,
+    description: String,
+    default: Boolean,
+    compared: Boolean,
+    modified: DateTime,
+    created: DateTime
+}
+```
+
+
+##### API Calls
+| Method | HTTP request | Description |
+| --- | --- | --- |
+| get | /api/criteria | Get all criteria for current user |
+| post | /api/criteria | Add a criteria for current user |
+| get | /api/criteria/{criteria_id} | Get a criteria |
+| post | /api/criteria/{criteria_id} | Update a criteria |
+
+***
