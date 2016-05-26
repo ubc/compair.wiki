@@ -339,7 +339,7 @@ Additional unrestricted access fields:
 ##### API Calls
 | Method | HTTP request | Description |
 | --- | --- | --- |
-| get | /api/courses/{course_id}/report | Get report on all or selected assignments for a course |
+| post | /api/courses/{course_id}/report | Generate report on all or selected assignments for a course |
 
 ***
 
