@@ -38,5 +38,5 @@
 | get | /api/courses/{course_id}/assignments/{assignment_id} | Get assignment |
 | post | /api/courses/{course_id}/assignments/{assignment_id} | Update assignment |
 | delete | /api/courses/{course_id}/assignments/{assignment_id} | Remove assignment |
-| get | /api/courses/{course_id}/assignments/current_user/status | Returns the current user's assignment status for all assignments in course |
+| get | /api/courses/{course_id}/assignments /current_user/status | Returns the current user's assignment status for all assignments in course |
 | get | /api/courses/{course_id}/assignments/{assignment_id} /current_user/status | Returns the current user's assignment status for the assignment |
