@@ -15,7 +15,7 @@
     content: string,
     created: datetime
 }
-
+```
 
 #### API Calls
 ##### GET /api/courses/{course_id}/assignment/{assignment_id}/comparisons
