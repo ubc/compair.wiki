@@ -29,7 +29,7 @@
 }
 ```
 
-### API Calls
+#### API Calls
 
 ##### GET /api/courses/{course_id}/assignments
 ##### POST /api/courses/{course_id}/assignments
