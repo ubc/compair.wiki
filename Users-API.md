@@ -29,12 +29,15 @@
 ```
 
 #### API Calls
-| Method | HTTP request | Description |
-| --- | --- | --- |
-| get | /api/users[?search={name}] | Paginated list all users. Optionally searchable by first/last name |
-| post | /api/users | Create a user |
-| get | /api/users/{user_id} | Get user |
-| post | /api/users/{user_id} | Update user |
-| post | /api/password | Update current user's password |
-| get | /api/users/{user_id}/courses | List all courses for user |
-| get | /api/users/{user_id}/edit | Check if current user has edit permissions for user |
+
+##### GET /api/users[?search={name}]
+Paginated list all users. Optionally searchable by first/last name
+##### POST /api/users
+##### GET /api/users/{user_id}
+##### POST /api/users/{user_id}
+##### POST /api/password
+Update current user's password
+##### GET /api/users/{user_id}/edit
+Check if current user has edit permissions for user
+##### GET /api/users/{user_id}/courses
+List all courses the user is enrolled in
