@@ -19,5 +19,7 @@
 
 #### API Calls
 ##### GET /api/courses/{course_id}/assignment/{assignment_id}/comparisons
+
 Get the next or current comparison set (if incomplete) for current user for the assignment
+
 ##### POST /api/courses/{course_id}/assignment/{assignment_id}/comparisons
