@@ -22,9 +22,7 @@
 
 #### API Calls
 
-| Method | HTTP request | Description |
-| --- | --- | --- |
-| get | /api/courses | Paginated list all courses |
-| post | /api/courses | Create a course |
-| get | /api/courses/{course_id} | Get course |
-| post | /api/courses/{course_id} | Update course |
+##### GET /api/courses
+##### POST /api/courses
+##### GET /api/courses/{course_id}
+##### POST /api/courses/{course_id}
