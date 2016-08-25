@@ -1,1 +1,1 @@
-[api docs](https://github.com/ubc/acj-versus/wiki/api)
+ 
