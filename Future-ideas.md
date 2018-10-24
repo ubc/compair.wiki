@@ -18,6 +18,8 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 * **Set an option for assignments limiting the number of comparisons that require feedback** - For use in courses that might value a more accurate ranking over learning via writing peer feedback; current workaround is to enter one character in each feedback box.
 
+* **Group sync with Canvas** - Syncing group from Canvas into ComPAIR would simplify group manage for instructors (so they only need to create the groups once). Would introduce several coding complications and new Canvas API integration.
+
 ## UX/UI improvements
 
 * **Change status bar UI to more clearly indicate process** - Experiment with better ways to show students the overall scope and where they are in it. See [peerScholar screenshot](https://user-images.githubusercontent.com/6118592/38058619-602269e6-3298-11e8-8a6e-7fda8e6e5f8d.jpg) for one approach to this.
