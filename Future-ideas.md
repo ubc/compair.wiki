@@ -14,7 +14,7 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 * **Give instructors and/or admins to select the scoring algorithm used** - Add this option on the course or assignment level, since we have multiple options now. 
 
-* **Make grading more robust** - Add manual entry option for grading and change how grades can be calculated. On the assignment form, change participation grade to simply grade. Allow for six options instead of three, enabling participation-based and instructor-entered for each of the three areas (answering, comparing, self-evaluating). Each of the six options gets its own weighting, totaling 100% overall. On the comparisons tab, conditionally display input fields for manually entering (percentage-based) grades related to the answer, feedback, and self-evaluation.
+* **Make grading more robust** - Add manual entry option for grading and change how grades can be calculated. On the assignment form, change participation grade to simply grade. Allow for six options instead of three, enabling participation-based and instructor-entered for each of the three areas (answering, comparing, self-evaluating). Each of the six options gets its own weighting, totaling 100% overall. On the comparisons tab, conditionally display input fields for manually entering (percentage-based) grades related to the answer, feedback, and self-evaluation (a request was also made for this externally by UNB).
 
 * **Set an option for assignments limiting the number of comparisons that require feedback** - For use in courses that might value a more accurate ranking over learning via writing peer feedback; current workaround is to enter one character in each feedback box.
 
