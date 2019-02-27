@@ -8,6 +8,8 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 * **Allow richer text/media in peer feedback** - Make feedback options as rich as answering, allowing for more customization and file uploads. (Since file metadata may identify the feedback giver, possibly restrain this to feedback outside comparisons?)
 
+* **Expand options for RTE** - Allow for more formatting options and shortcuts (e.g., ctrl-K to insert hyperlink)
+
 * **Create internal notifications system** - Start with alerting students to what we email them about, e.g., new feedback added, upcoming end date for answering, comparing, or self-evaluating.
 
 * **Enable feedback from instructors/TAs on comparisons themselves** - Add a button for instructors/TAs to leave feedback from the comparisons tab for each student shown. This button could appear in the h4 divider that contains the student's name (last, first) on the right-hand side and launch a modal (same as it does on the answers tab) to write the feedback.
