@@ -56,6 +56,6 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 ## Support sites
 
-* **Add interactive demo of comparative judgement and results** - Something along the lines of [this demo](https://www.nomoremarking.com/demo1).
+* **Add interactive demo of comparative judgement and results (developer suggestion)** - Something along the lines of [this demo](https://www.nomoremarking.com/demo1).
 
-* **Include additional assignments in demo** - Show a completed assignment (with scores/ranking) and a group assignment.
+* **Include additional assignments in demo (instructor request)** - Show a completed assignment (with scores/ranking) and a group assignment.
