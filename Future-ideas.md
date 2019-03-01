@@ -2,49 +2,57 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 ## Feature requests
 
-* **Add customizable general grace period that applies to each phase of an assignment** - Allow for setting a "late" timeframe for answering, comparing, and self-evaluating during which students can still submit responses though these are marked as late. Note that the UI would need to allow students to access the step up until this later time (i.e., buttons and links still visible and working) but the displayed cut-off should probably still be the original time.
+### Assignment flexibility
 
-* **Allow assignments to be restricted to particular groups** - Useful in situations (e.g., research) requiring a/b options; current workaround is to set up separate courses.
+* **Add customizable general grace period that applies to each phase of an assignment (instructor/student request)** - Allow for setting a "late" time-frame for answering, comparing, and self-evaluating during which students can still submit responses, though these are marked as late. Note that the UI would need to allow students to access the step up until this later time (i.e., buttons and links still visible and working) but the displayed cut-off should probably still be the original time.
 
-* **Allow richer text/media in peer feedback** - Make feedback options as rich as answering, allowing for more customization and file uploads. (Since file metadata may identify the feedback giver, possibly restrain this to feedback outside comparisons?)
+* **Allow assignments to be restricted to particular groups (instructor/researcher request)** - Useful in situations (e.g., research) requiring a/b options; current workaround is to set up separate courses and enroll the desired proportion of students in each.
 
-* **Expand options for RTE** - Allow for more formatting options and shortcuts (e.g., ctrl-K to insert hyperlink)
+* **Enable duplicating assignments between courses (instructor request)** - Instructors can currently duplicate an assignment, but only within the same course. Expand this capability to duplicate assignments across different courses.
 
-* **Create internal notifications system** - Start with alerting students to what we email them about, e.g., new feedback added, upcoming end date for answering, comparing, or self-evaluating.
+* **Give instructors and/or admins the option to select the scoring algorithm used (developer suggestion)** - Add this option on the course or assignment level, since we have multiple options now. 
 
-* **Enable feedback from instructors/TAs on comparisons themselves** - Add a button for instructors/TAs to leave feedback from the comparisons tab for each student shown. This button could appear in the h4 divider that contains the student's name (last, first) on the right-hand side and launch a modal (same as it does on the answers tab) to write the feedback.
+* **Let instructors enable visibility of comparison answers for students (instructor/ISS request)** - Include the ability for instructors to choose if students see the peer answer their answer was compared with in the context of the feedback they received from that comparison.
 
-* **Give instructors and/or admins the option to select the scoring algorithm used** - Add this option on the course or assignment level, since we have multiple options now. 
+### Comparison flexibility
 
-* **Make grading more robust** - Add manual entry option for grading and change how grades can be calculated. On the assignment form, change participation grade to simply grade. Allow for six options instead of three, enabling participation-based and instructor-entered for each of the three areas (answering, comparing, self-evaluating). Each of the six options gets its own weighting, totaling 100% overall. On the comparisons tab, conditionally display input fields for manually entering (percentage-based) grades related to the answer, feedback, and self-evaluation (a request was also made for this externally by UNB).
+* **Allow richer text/media in peer feedback (instructor request)** - Make feedback options as rich as answering, allowing for more customization and file uploads when students give each other feedback. (Since file metadata may identify the feedback giver, possibly restrain this to feedback outside comparisons?)
 
-* **Set an option for assignments limiting the number of comparisons that require feedback** - For use in courses that might value a more accurate ranking over learning via writing peer feedback; current workaround is to enter one character in each feedback box.
+* **Enable feedback from instructors/TAs on comparisons themselves (student request)** - Add a button for instructors/TAs to leave feedback from the comparisons tab for each student shown. This button could appear in the h4 divider that contains the student's name (last, first) on the right-hand side and launch a modal (same as it does on the answers tab) to write the feedback. Students could view the feedback where they can see their comparisons.
 
-* **Group sync with Canvas** - Syncing group from Canvas into ComPAIR would simplify group manage for instructors (so they only need to create the groups once). Would introduce several coding complications and new Canvas API integration, but UBC instructors stress wanting this.
+* **Set an option for limiting the number of comparisons that require feedback (instructor/researcher request)** - For use in courses that might value a more accurate ranking over learning via writing peer feedback; current workaround is to enter one character in each feedback box.
 
-* **Allow copying assignments between courses** - Instructors can currently duplicate an assignment, but only within the same course. Expand this capability to duplicate assignments across different courses.
+### Reports
 
-## UX/UI improvements
+* **Let instructors download assignment outcomes from the Participation tab (developer suggestion)** - Enable instructors to download report(s) for the assignment they are viewing when in the Participation tab for that assignment. Could either be a button that opens a modal (which then generates the link to click to download similar to existing Download Reports screen) or directly downloads the report (preferable, if possible).
 
-* **Change status bar UI to more clearly indicate process** - Experiment with better ways to show students the overall scope and where they are in it. See [peerScholar screenshot](https://user-images.githubusercontent.com/6118592/38058619-602269e6-3298-11e8-8a6e-7fda8e6e5f8d.jpg) for one approach to this.
+### System-wide 
 
-* **Let instructors download assignment outcomes from the Participation tab** - Enable instructors to download report(s) for the assignment they are viewing when in the Participation tab for that assignment. Could either be a button that opens a modal (which then generates the link to click to download similar to existing Download Reports screen) or directly downloads the report (preferable, if possible).
+* **Change status bar UI to more clearly indicate process (developer suggestion)** - Experiment with better ways to show students the overall scope and where they are in it. See [peerScholar screenshot](https://user-images.githubusercontent.com/6118592/38058619-602269e6-3298-11e8-8a6e-7fda8e6e5f8d.jpg) for one approach to this.
 
-* **Switch delete confirmation to more customizable dialogue** - Enable customization of button text and focus. Ideally we repeat action in buttons vs. just yes/no and have in focus the action that is least destructive (in this case, cancel).
+* **Create internal notifications system (student request)** - Start with alerting students to what we notify them over email them about, e.g., new feedback added, upcoming end date for answering, comparing, or self-evaluating.
+
+* **Expand options for RTE (instructor request)** - Allow for more formatting options and shortcuts in the rich text editors (e.g., ctrl-K to insert hyperlink)
+
+* **Make grading more robust (instructor request)** - Add manual entry option for grading and change how grades can be calculated. On the assignment form, change participation grade to simply grade. Allow for six options instead of three, enabling participation-based and instructor-entered for each of the three areas (answering, comparing, self-evaluating). Each of the six options gets its own weighting, totaling 100% overall. On the comparisons tab, conditionally display input fields for manually entering (percentage-based) grades related to the answer, feedback, and self-evaluation (a request was also made for this externally by UNB).
+
+* **Switch delete confirmation to more customizable dialogue (developer suggestion)** - Enable customization of button text and focus. Ideally we repeat action in buttons vs. just yes/no and have in focus the action that is least destructive (in this case, cancel).
+
+* **Sync groups with Canvas (instructor request)** - Syncing group from Canvas into ComPAIR would simplify group management for instructors (so they only need to create the groups once). Would introduce several coding complications and new Canvas API integration, but UBC instructors have stressed wanting this.
 
 ## Code cleanup
 
-* **Add sentry for crash monitoring** - See [this](https://github.com/getsentry/sentry).
+* **Add sentry for crash monitoring (developer suggestion)** - See [this](https://github.com/getsentry/sentry).
 
-* **Improve automated testing of workflows** - Update existing front-end and integration tests so they are working with the current UI, add new integration tests to fully cover the common workflows (see the test plan in ServiceNow), and look into alternatives to / issues with saucelabs.
+* **Improve automated testing of workflows (developer suggestion)** - Update existing front-end and integration tests so they are working with the current UI, add new integration tests to fully cover the common workflows (see the test plan in ServiceNow), and look into alternatives to / issues with saucelabs.
 
-* **Make database migration run automatically** - Useful for contexts outside of our own.
+* **Make database migration run automatically (developer suggestion)** - Useful for contexts outside of our own.
 
-* **Refactor the login and authentication** - See [this](http://thejackalofjavascript.com/architecting-a-restful-node-js-app/).
+* **Refactor the login and authentication (developer suggestion)** - See [this](http://thejackalofjavascript.com/architecting-a-restful-node-js-app/).
 
-* **Replace flask restful with flask marshmallow** - Flask restful doesn't provide options for hiding certain fields based on lambda conditions for specific records in a list (e.g., emails from #618). Instead we can refactor our api serialization to use flask marshmallow which has similar features, usage, and extra features that can simplify our current serialization methods.
+* **Replace flask restful with flask marshmallow (developer suggestion)** - Flask restful doesn't provide options for hiding certain fields based on lambda conditions for specific records in a list (e.g., emails from #618). Instead we can refactor our api serialization to use flask marshmallow which has similar features, usage, and extra features that can simplify our current serialization methods.
 
-* **Revisit and improve how caching works** - Look into separating return data into normal (cached) data and status (not cached) endpoints.
+* **Revisit and improve how caching works (developer suggestion)** - Look into separating return data into normal (cached) data and status (not cached) endpoints.
 
 ## Support sites
 
