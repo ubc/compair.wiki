@@ -22,11 +22,11 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 * **Set an option for limiting the number of comparisons that require feedback (instructor/researcher request)** - For use in courses that might value a more accurate ranking over learning via writing peer feedback; current workaround is to enter one character in each feedback box.
 
-### Reports
+### Report flexibility
 
 * **Let instructors download assignment outcomes from the Participation tab (developer suggestion)** - Enable instructors to download report(s) for the assignment they are viewing when in the Participation tab for that assignment. Could either be a button that opens a modal (which then generates the link to click to download similar to existing Download Reports screen) or directly downloads the report (preferable, if possible).
 
-### System-wide 
+### System-wide improvements
 
 * **Change status bar UI to more clearly indicate process (developer suggestion)** - Experiment with better ways to show students the overall scope and where they are in it. See [peerScholar screenshot](https://user-images.githubusercontent.com/6118592/38058619-602269e6-3298-11e8-8a6e-7fda8e6e5f8d.jpg) for one approach to this.
 
