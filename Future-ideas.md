@@ -24,6 +24,8 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 ### Report flexibility
 
+* **Enable downloading of answers themselves in separate files (instructor request)** - Let instructors download answers as individual files, which can then be uploaded to plagiarism-checking service sites.
+
 * **Let instructors download assignment outcomes from the Participation tab (developer suggestion)** - Enable instructors to download report(s) for the assignment they are viewing when in the Participation tab for that assignment. Could either be a button that opens a modal (which then generates the link to click to download similar to existing Download Reports screen) or directly downloads the report (preferable, if possible).
 
 ### System-wide improvements
