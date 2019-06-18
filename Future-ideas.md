@@ -4,7 +4,7 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 ### Assignment flexibility
 
-* **Add customizable general grace period that applies to each phase of an assignment (instructor/student request)** - Allow for setting a "late" time-frame for answering, comparing, and self-evaluating during which students can still submit responses, though these are marked as late. Note that the UI would need to allow students to access the step up until this later time (i.e., buttons and links still visible and working) but the displayed cut-off should probably still be the original time.
+* **Add customizable general grace period that applies to each phase of an assignment (instructor/student request)** - Allow for setting a "late" toggle for answering, comparing, and self-evaluating during which students can still submit responses, though these are marked as late. Note that the UI would need to allow students to access the step up to 24 hours late (i.e., buttons and links still visible and working), but the displayed cut-off should still be the original time.
 
 * **Allow assignments to be restricted to particular groups (instructor/researcher request)** - Useful in situations (e.g., research) requiring a/b options; current workaround is to set up separate courses and enroll the desired proportion of students in each.
 
@@ -14,9 +14,13 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 * **Let instructors enable visibility of comparison answers for students (instructor/ISS request)** - Include the ability for instructors to choose if students see the peer answer their answer was compared with in the context of the feedback they received from that comparison.
 
+* **Let instructors show criteria outcomes to students (instructor request)** - Enable displaying to students how they performed comparatively on 2+ criteria.
+
+* **Set and enforce word count min/max for textboxes (instructor/student request)** - Let instructors specify a min/max for answers and feedback, and display and track this for students.
+
 ### Comparison flexibility
 
-* **Allow richer text/media in peer feedback (instructor request)** - Make feedback options as rich as answering, allowing for more customization and file uploads when students give each other feedback. (Since file metadata may identify the feedback giver, possibly restrain this to feedback outside comparisons?)
+* **Allow file uploads in peer feedback (instructor request)** - Make feedback options as rich as answering, allowing file uploads when students give each other feedback. (Since file metadata may identify the feedback giver, possibly restrain this to feedback outside comparisons?)
 
 * **Enable feedback from instructors/TAs on comparisons themselves (student request)** - Add a button for instructors/TAs to leave feedback from the comparisons tab for each student shown. This button could appear in the h4 divider that contains the student's name (last, first) on the right-hand side and launch a modal (same as it does on the answers tab) to write the feedback. Students could view the feedback where they can see their comparisons.
 
