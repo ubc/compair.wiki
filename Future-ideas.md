@@ -16,6 +16,8 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 * **Let instructors show criteria outcomes to students (instructor request)** - Enable displaying to students how they performed comparatively on 2+ criteria.
 
+* **Provide option to include any peer feedback on the self-evaluation screen (instructor/student request)** - Help students reflect on what others wrote about their answer (when available), but needs to toggle for situations where instructors don't want students using what peers say in responses.
+
 * **Set and enforce word count min/max for textboxes (instructor/student request)** - Let instructors specify a min/max for answers and feedback, and display and track this for students.
 
 ### Comparison flexibility
