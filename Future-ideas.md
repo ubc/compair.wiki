@@ -12,6 +12,8 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 * **Give instructors and/or admins the option to select the scoring algorithm used (developer suggestion)** - Add this option on the course or assignment level, since we have multiple options now. 
 
+* **Include further training when using practice pairs for an assignment (researchers/instructor suggestion** - Ask instructors to set feedback for comparison examples based on the student's choice for each criterion. Requires adding a new screen after a comparison example has been done to give the student the feedback.
+
 * **Let instructors enable visibility of comparison answers for students (instructor/ISS request)** - Include the ability for instructors to choose if students see the peer answer their answer was compared with in the context of the feedback they received from that comparison.
 
 * **Let instructors show criteria outcomes to students (instructor request)** - Enable displaying to students how they performed comparatively on 2+ criteria.
