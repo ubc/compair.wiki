@@ -32,6 +32,8 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 ### Report flexibility
 
+* **Add time-based reporting (instructor suggestion)** - Decide how to best calculate from the analytics: how much time a student is spending on each comparison, how much time a student is spending on all comparisons for a given assignment, how much time students are spending on average on comparisons for a given assignment, how each student compares to the average (perhaps using buckets, e.g., close to average, slightly above, slightly below, much higher, much lower), etc. Share in new report. Repeat with self-evaluations too?
+
 * **Enable downloading of answers themselves in separate files (instructor request)** - Let instructors download answers as individual files, which can then be uploaded to plagiarism-checking service sites.
 
 * **Let instructors download assignment outcomes from the Participation tab (developer suggestion)** - Enable instructors to download report(s) for the assignment they are viewing when in the Participation tab for that assignment. Could either be a button that opens a modal (which then generates the link to click to download similar to existing Download Reports screen) or directly downloads the report (preferable, if possible).
