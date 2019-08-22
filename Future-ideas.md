@@ -22,7 +22,7 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 * **Set and enforce word count min/max for textboxes (instructor/student request)** - Let instructors specify a min/max for answers and feedback, and display and track this for students.
 
-* **Streamline use of groups for assignments (instructor request)** - Allow easier assignment of groups especially for large classes, e.g., a file upload that can assign students to groups vs. having to do each individually.
+* **Streamline use of groups for assignments (instructor request)** - Allow easier assignment of groups especially for large classes (800+ students in existing groups of 6 is a significant time commitment to sort manually), e.g., a file upload that can assign students to groups vs. having to do each individually.
 
 ### Comparison flexibility
 
