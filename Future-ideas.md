@@ -8,6 +8,8 @@ If time/resources permit and "Later Version" issues have been addressed, these a
 
 * **Allow assignments to be restricted to particular groups (instructor/researcher request)** - Useful in situations (e.g., research) requiring a/b options; current workaround is to set up separate courses and enroll the desired proportion of students in each.
 
+* **Allow assignments to use different groups (instructor request)** - Enables use case of instructor switching up the groups for each ComPAIR assignment; otherwise requires setting up a new course.
+
 * **Enable duplicating assignments between courses (instructor request)** - Instructors can currently duplicate an assignment, but only within the same course. Expand this capability to duplicate assignments across different courses.
 
 * **Give instructors and/or admins the option to select the scoring algorithm used (developer suggestion)** - Add this option on the course or assignment level, since we have multiple options now. 
